@@ -28,3 +28,19 @@ print("result2:", result2)
 
 result3 = math.asin(0.4)
 print("result3:", result3)
+
+
+print("========Error handlin system ========")
+
+car_dict = dict(name="Toyota", year="2026", electric=True)
+
+try:
+    print("passed here")
+    result = car_dict["origin"]
+    print("result:", result)
+except KeyError as err:
+    print("no origin:", err)
+else:
+    print("everythink ok")
+finally:
+    print("it work")
