@@ -7,7 +7,7 @@
 
 import array  # package/module
 import math
-from math import ceil, asin
+from math import ceil, asin  # only ceiland asim
 print("===== What is the object========= ")
 # An object has state and method properties
 # In Python everythin is object
